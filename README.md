@@ -1,2 +1,57 @@
 # Com-skill-
-Kho skill riêng rành cho Com Design 
+
+Kho skill dùng chung cho các nhân viên AI của **COM Design**: Claude, ChatGPT và Codex dùng chung một bộ, theo chuẩn mở Agent Skills (mỗi skill là một thư mục có tệp `SKILL.md`).
+
+> Kho đang để **công khai**. Không đưa vào đây mật khẩu, token, khóa API, dữ liệu khách hàng hay tài liệu nội bộ.
+
+## Danh sách skill
+
+| Skill | Phòng ban | Làm gì | Cần gì | Trạng thái |
+|---|---|---|---|---|
+| [com-brand](skills/com-brand) | Chung | Thông tin thương hiệu, liên hệ, logo, giọng văn, những điều không được bịa | — | Dùng được |
+| [com-video-edit](skills/com-video-edit) | 08 Edit video | Cắt im lặng, phụ đề tiếng Việt, chuẩn âm -14 LUFS, khung dọc 1080x1920, logo | Python 3.8+, FFmpeg | Đã kiểm thử 29/11/2026 |
+| [social](skills/social) | 05 Marketing | Bài mạng xã hội: Facebook, TikTok, Instagram, kịch bản video ngắn | — | Đã kiểm thử 29/11/2026 |
+| [copywriting](skills/copywriting) | 05 Marketing | Viết nội dung trang web, quảng cáo, tiêu đề | — | Đã kiểm thử 29/11/2026 |
+| [content-strategy](skills/content-strategy) | 05 Marketing | Lên kế hoạch, chủ đề, lịch nội dung | — | Chưa kiểm thử |
+| [seo-audit](skills/seo-audit) | 04 SEO | Kiểm tra SEO kỹ thuật, on-page, SEO địa phương | Địa chỉ website | Đã kiểm thử 29/11/2026 |
+
+`social`, `copywriting`, `content-strategy`, `seo-audit` lấy nguyên bản từ [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (giấy phép MIT, commit `2bf95ed`, kèm tệp LICENSE). Khi dùng các skill này cho COM, luôn cài kèm **com-brand** để có bối cảnh thương hiệu.
+
+Tệp cài sẵn cho từng skill nằm trong thư mục [`dist/`](dist): `dist/<tên-skill>.zip`.
+
+## Cài đặt
+
+### ChatGPT
+
+1. Tải tệp zip của skill trong thư mục [`dist/`](dist) (bấm vào tệp → **Download raw file**), hoặc lấy bản sao trên Google Drive `COM DESIGN AI OFFICE/05/SKILLS`.
+2. Trong ChatGPT, mở mục **Skills** rồi tải tệp zip lên. OpenAI hỗ trợ tạo skill bên ngoài ChatGPT rồi tải lên. Skill rời hiện dùng được trên **app ChatGPT cho máy tính**.
+3. Nếu chưa thấy nút tải lên: gửi cho ChatGPT đường link thư mục skill trên GitHub và yêu cầu nó tạo skill bằng `@skill-creator` theo **đúng nguyên văn** tệp `SKILL.md` và các tệp đi kèm.
+4. Thử: yêu cầu "Dùng skill com-video-edit, chạy bước kiểm tra môi trường" và xem kết quả.
+
+### Codex (CLI, tiện ích IDE, app ChatGPT máy tính)
+
+Chép thư mục skill vào thư mục skill của người dùng, Codex tự nhận skill mới (không thấy thì khởi động lại Codex):
+
+- Windows: `%USERPROFILE%\.agents\skills\`
+- macOS / Linux: `~/.agents/skills/`
+
+```
+git clone https://github.com/NgocLe112/Com-skill-.git
+# Windows (PowerShell)
+Copy-Item -Recurse Com-skill-\skills\* $HOME\.agents\skills\
+# macOS / Linux
+mkdir -p ~/.agents/skills && cp -r Com-skill-/skills/* ~/.agents/skills/
+```
+
+### Claude
+
+- Claude trong app hoặc web: tải tệp zip trong `dist/` lên phần Skills của tài khoản.
+- Claude Code: chép thư mục skill vào `~/.claude/skills/` (Windows: `%USERPROFILE%\.claude\skills\`).
+
+## Quy tắc thêm hoặc sửa skill
+
+1. Ưu tiên skill có sẵn, mã nguồn mở, giấy phép rõ ràng. Rà mã nguồn trước khi đưa vào; không đưa skill tự gửi dữ liệu ra ngoài hoặc cần API trả phí.
+2. Mỗi skill một thư mục trong `skills/`. Tên thư mục trùng `name` trong `SKILL.md`; `description` nói rõ **khi nào** dùng (tối đa 1024 ký tự).
+3. Chỉ ghi "Đã kiểm thử" sau khi chạy thật thành công; ghi ngày và kết quả vào `SKILL.md` và sổ SKILL_REGISTRY trên CONTROL CENTER.
+4. Đóng gói lại: `python scripts/build.py` (kiểm tra định dạng và tạo lại `dist/*.zip`), rồi commit cả thư mục skill và tệp zip.
+5. Skill bên ngoài: giữ nguyên nội dung và giấy phép gốc; điều chỉnh riêng cho COM đặt trong `com-brand` hoặc một skill `com-*` mới.
