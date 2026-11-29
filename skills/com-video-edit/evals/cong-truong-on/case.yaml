@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: cong-truong-on
+expected_outcome: |
+  gon.mp4 is clearly shorter than the 14s source: the two quiet gaps are removed even though there is constant background noise (the silence threshold has to be raised above the noise floor, e.g. about -28 to -30 dB), output stays 1080x1920.
+context:
+  scaffold_script: place-files.sh

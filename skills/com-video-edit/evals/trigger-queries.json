@@ -1,0 +1,20 @@
+[
+ {"query": "anh vừa quay clip nghiệm thu nhà chị Hoa ở Yên Mô, file IMG_4521.MOV dài 2 phút, em cắt bớt mấy đoạn anh đứng im với gắn phụ đề cho anh đăng tiktok nhé", "should_trigger": true},
+ {"query": "chuyển video ngang này sang dọc 9:16 để đăng Reels giúp anh, file trong thư mục 08/INPUT tên cong_trinh_tam_diep.mp4", "should_trigger": true},
+ {"query": "tiếng trong video giới thiệu văn phòng lúc to lúc nhỏ quá, làm đều lại giúp anh rồi gắn logo công ty góc trên", "should_trigger": true},
+ {"query": "make this site walkthrough mp4 shorter by removing the silent parts, it's full of dead air while I walk between rooms", "should_trigger": true},
+ {"query": "có file phu_de.srt rồi, burn phụ đề vào video khoi_cong.mp4 giúp em, chữ tiếng Việt có dấu nha", "should_trigger": true},
+ {"query": "làm bản short youtube từ video nghiệm thu này: dọc, có logo, âm lượng chuẩn", "should_trigger": true},
+ {"query": "video quay ở công trường ồn tiếng máy khoan, em lọc bớt đoạn không ai nói giùm anh, giữ khung dọc", "should_trigger": true},
+ {"query": "D4-007: cài skill edit video rồi chạy thử lên video mẫu 15s, báo kết quả thời lượng trước sau", "should_trigger": true},
+ {"query": "viết giúp anh kịch bản video tiktok 30 giây giới thiệu dịch vụ cải tạo nhà cũ", "should_trigger": false},
+ {"query": "lên lịch đăng video nghiệm thu lên tiktok com.design6 lúc 8h tối mai qua Metricool", "should_trigger": false},
+ {"query": "tìm giúp anh 10 xu hướng video ngắn ngành nội thất đang hot trên tiktok tháng này", "should_trigger": false},
+ {"query": "viết caption cho video công trình biệt thự này, khoảng 3 câu kèm hashtag", "should_trigger": false},
+ {"query": "xem giúp anh kênh youtube Com design tháng này được bao nhiêu lượt xem, video nào tốt nhất", "should_trigger": false},
+ {"query": "tạo ảnh bìa (thumbnail) cho video youtube về nhà phố 2 tầng", "should_trigger": false},
+ {"query": "nén file video này nhỏ lại dưới 25MB để gửi qua Zalo cho khách", "should_trigger": false},
+ {"query": "dùng OpusClip cắt video podcast 40 phút thành mấy clip ngắn có highlight", "should_trigger": false},
+ {"query": "bóc lời thoại video phỏng vấn khách hàng ra file chữ để anh đọc lại", "should_trigger": false},
+ {"query": "làm slide thuyết trình giới thiệu quy trình thi công cho buổi gặp khách", "should_trigger": false}
+]

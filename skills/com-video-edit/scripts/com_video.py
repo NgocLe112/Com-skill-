@@ -135,7 +135,11 @@ def edit(args):
     if cut:
         graph.append(f"{v}select='{expr}',setpts=N/FRAME_RATE/TB[vc]")
         v = "[vc]"
-    if args.vertical:
+    if args.vertical and abs(info["width"] / info["height"] - 9 / 16) < 0.02:
+        # Already 9:16: just bring it to 1080x1920, no blurred frame around it.
+        graph.append(f"{v}scale=1080:1920,setsar=1[vv]")
+        v = "[vv]"
+    elif args.vertical:
         w, h = 1080, 1920
         graph += [
             f"{v}split[va][vb]",
@@ -159,7 +163,11 @@ def edit(args):
     inputs = ["-i", args.input]
     if args.logo:
         inputs += ["-i", args.logo]
-        graph += [f"[1:v]scale={args.logo_width}:-1[lg]", f"{v}[lg]overlay=W-w-40:60[vl]"]
+        out_w, out_h = (1080, 1920) if args.vertical else (info["width"], info["height"])
+        # Default: 20% of the shorter side (216px on 1080x1920, 144px on 1280x720).
+        logo_w = args.logo_width or max(80, round(min(out_w, out_h) * 0.2))
+        margin = max(16, round(min(out_w, out_h) * 0.035))
+        graph += [f"[1:v]scale={logo_w}:-1[lg]", f"{v}[lg]overlay=W-w-{margin}:{margin}[vl]"]
         v = "[vl]"
 
     a = None
@@ -181,8 +189,9 @@ def edit(args):
     cmd += ["-map", v if v != "[0:v]" else "0:v"]
     if a:
         cmd += ["-map", a, "-c:a", "aac", "-b:a", "160k"]
+    # -shortest: loudnorm pads ~0.1s of audio; end the file with the video.
     cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-            "-movflags", "+faststart", args.output]
+            "-shortest", "-movflags", "+faststart", args.output]
     run(cmd)
     out = probe(args.output)
     print(json.dumps({
@@ -218,7 +227,7 @@ def main():
     e.add_argument("--vertical", action="store_true", help="xuất 1080x1920 nền mờ")
     e.add_argument("--loudnorm", action="store_true", help="chuẩn âm lượng -14 LUFS")
     e.add_argument("--logo", help="ảnh logo PNG trong suốt đặt góc trên phải")
-    e.add_argument("--logo-width", type=int, default=220)
+    e.add_argument("--logo-width", type=int, default=None, help="độ rộng logo (px); mặc định 20%% cạnh ngắn")
     e.set_defaults(func=edit)
     args = p.parse_args()
     args.func(args)

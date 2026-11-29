@@ -8,8 +8,8 @@ Kho skill dùng chung cho các nhân viên AI của **COM Design**: Claude, Chat
 
 | Skill | Phòng ban | Làm gì | Cần gì | Trạng thái |
 |---|---|---|---|---|
-| [com-brand](skills/com-brand) | Chung | Thông tin thương hiệu, liên hệ, logo, giọng văn, những điều không được bịa | — | Dùng được |
-| [com-video-edit](skills/com-video-edit) | 08 Edit video | Cắt im lặng, phụ đề tiếng Việt, chuẩn âm -14 LUFS, khung dọc 1080x1920, logo | Python 3.8+, FFmpeg | Đã kiểm thử 29/11/2026 |
+| [com-brand](skills/com-brand) | Chung | Thông tin thương hiệu, liên hệ, logo, giọng văn, những điều không được bịa | — | Đã kiểm thử 29/11/2026 (skill-creator, 8/8) |
+| [com-video-edit](skills/com-video-edit) | 08 Edit video | Cắt im lặng, phụ đề tiếng Việt, chuẩn âm -14 LUFS, khung dọc 1080x1920, logo | Python 3.8+, FFmpeg | Đã kiểm thử 29/11/2026 (skill-creator, 11/11) |
 | [social](skills/social) | 05 Marketing | Bài mạng xã hội: Facebook, TikTok, Instagram, kịch bản video ngắn | — | Đã kiểm thử 29/11/2026 |
 | [copywriting](skills/copywriting) | 05 Marketing | Viết nội dung trang web, quảng cáo, tiêu đề | — | Đã kiểm thử 29/11/2026 |
 | [content-strategy](skills/content-strategy) | 05 Marketing | Lên kế hoạch, chủ đề, lịch nội dung | — | Chưa kiểm thử |
@@ -23,7 +23,7 @@ Tệp cài sẵn cho từng skill nằm trong thư mục [`dist/`](dist): `dist/
 
 ### ChatGPT
 
-1. Tải tệp zip của skill trong thư mục [`dist/`](dist) (bấm vào tệp → **Download raw file**), hoặc lấy bản sao trên Google Drive `COM DESIGN AI OFFICE/05/SKILLS`.
+1. Tải tệp zip của skill trong thư mục [`dist/`](dist) (bấm vào tệp → **Download raw file**), hoặc lấy bản sao trên Google Drive `COM DESIGN AI OFFICE/KHO_SKILL_CHUNG`.
 2. Trong ChatGPT, mở mục **Skills** rồi tải tệp zip lên. OpenAI hỗ trợ tạo skill bên ngoài ChatGPT rồi tải lên. Skill rời hiện dùng được trên **app ChatGPT cho máy tính**.
 3. Nếu chưa thấy nút tải lên: gửi cho ChatGPT đường link thư mục skill trên GitHub và yêu cầu nó tạo skill bằng `@skill-creator` theo **đúng nguyên văn** tệp `SKILL.md` và các tệp đi kèm.
 4. Thử: yêu cầu "Dùng skill com-video-edit, chạy bước kiểm tra môi trường" và xem kết quả.
@@ -48,10 +48,17 @@ mkdir -p ~/.agents/skills && cp -r Com-skill-/skills/* ~/.agents/skills/
 - Claude trong app hoặc web: tải tệp zip trong `dist/` lên phần Skills của tài khoản.
 - Claude Code: chép thư mục skill vào `~/.claude/skills/` (Windows: `%USERPROFILE%\.claude\skills\`).
 
+## Kiểm thử skill (skill-creator)
+
+Skill do COM tự viết (`com-*`) được tạo và sửa bằng quy trình **skill-creator**: mỗi skill có thư mục `evals/` gồm các tình huống thử (`prompt.md`, `case.yaml`, `graders/` là các tiêu chí chấm, `files/` là tệp đầu vào) và `trigger-queries.json` (câu hỏi để kiểm tra AI có tự nhận ra lúc cần dùng skill không). Thư mục `evals/` không được đóng gói vào tệp zip.
+
+Chạy lại trên máy có Claude Code (lệnh tính phí theo lượt chạy model), trong thư mục skill: `claude plugin eval . --allow-tools Write,Edit,Bash --scaffold`.
+
 ## Quy tắc thêm hoặc sửa skill
 
-1. Ưu tiên skill có sẵn, mã nguồn mở, giấy phép rõ ràng. Rà mã nguồn trước khi đưa vào; không đưa skill tự gửi dữ liệu ra ngoài hoặc cần API trả phí.
-2. Mỗi skill một thư mục trong `skills/`. Tên thư mục trùng `name` trong `SKILL.md`; `description` nói rõ **khi nào** dùng (tối đa 1024 ký tự).
-3. Chỉ ghi "Đã kiểm thử" sau khi chạy thật thành công; ghi ngày và kết quả vào `SKILL.md` và sổ SKILL_REGISTRY trên CONTROL CENTER.
-4. Đóng gói lại: `python scripts/build.py` (kiểm tra định dạng và tạo lại `dist/*.zip`), rồi commit cả thư mục skill và tệp zip.
-5. Skill bên ngoài: giữ nguyên nội dung và giấy phép gốc; điều chỉnh riêng cho COM đặt trong `com-brand` hoặc một skill `com-*` mới.
+1. Skill mới hoặc sửa skill `com-*`: làm qua skill-creator (viết, tạo tình huống thử, chạy so sánh, chấm điểm) trước khi đưa vào kho.
+2. Ưu tiên skill có sẵn, mã nguồn mở, giấy phép rõ ràng. Rà mã nguồn trước khi đưa vào; không đưa skill tự gửi dữ liệu ra ngoài hoặc cần API trả phí.
+3. Mỗi skill một thư mục trong `skills/`. Tên thư mục trùng `name` trong `SKILL.md`; `description` nói rõ **khi nào** dùng (tối đa 1024 ký tự).
+4. Chỉ ghi "Đã kiểm thử" sau khi chạy thật thành công; ghi ngày và kết quả vào `SKILL.md` và sổ SKILL_REGISTRY trên CONTROL CENTER.
+5. Đóng gói lại: `python scripts/build.py` (kiểm tra định dạng và tạo lại `dist/*.zip`), rồi commit cả thư mục skill và tệp zip.
+6. Skill bên ngoài: giữ nguyên nội dung và giấy phép gốc; điều chỉnh riêng cho COM đặt trong `com-brand` hoặc một skill `com-*` mới.

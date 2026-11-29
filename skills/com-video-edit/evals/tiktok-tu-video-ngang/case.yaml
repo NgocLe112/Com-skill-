@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: tiktok-tu-video-ngang
+expected_outcome: |
+  tiktok.mp4 is 1080x1920, shorter than the 14s source because the two long pauses are cut, has the Vietnamese subtitles burned in with correct diacritics and in sync after the cuts, loudness normalised to about -14 LUFS, and the original ngang.mp4 is left unchanged.
+context:
+  scaffold_script: place-files.sh

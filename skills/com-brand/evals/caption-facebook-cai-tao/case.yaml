@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: caption-facebook-cai-tao
+expected_outcome: |
+  caption.md is a Vietnamese Facebook post of roughly 120-150 words about renovating old houses for COM Design, ends with the correct phone/Zalo 098.1144.338, and invents no prices, project names, customer names, years of experience or project counts.

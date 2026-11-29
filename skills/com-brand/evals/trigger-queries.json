@@ -1,0 +1,18 @@
+[
+ {"query": "viết bài facebook giới thiệu dịch vụ thiết kế nội thất chung cư cho fanpage công ty, cuối bài có số điện thoại", "should_trigger": true},
+ {"query": "soạn tin nhắn trả lời khách hỏi giá làm mái tôn sân thượng, anh tự gửi", "should_trigger": true},
+ {"query": "số zalo với địa chỉ văn phòng công ty mình ghi thế nào cho đúng nhỉ, anh cần điền vào form đăng ký Google Maps", "should_trigger": true},
+ {"query": "viết kịch bản tiktok 30s về sai lầm khi xây nhà ống, giọng gần gũi, có kêu gọi liên hệ COM", "should_trigger": true},
+ {"query": "write the meta description and SEO title for the comdesign.vn renovation service page", "should_trigger": true},
+ {"query": "làm banner quảng cáo facebook cho công ty, dùng đúng logo và màu thương hiệu", "should_trigger": true},
+ {"query": "viết đoạn giới thiệu công ty khoảng 100 chữ để đặt trên trang Về chúng tôi", "should_trigger": true},
+ {"query": "ChatGPT gửi bản nháp bài đăng này, rà giúp anh xem có chỗ nào bịa số liệu hay hứa giá không", "should_trigger": true},
+ {"query": "viết email cảm ơn nhà cung cấp gạch đã giao hàng đúng hẹn, giọng lịch sự", "should_trigger": false},
+ {"query": "giải thích giúp anh móng băng với móng cọc khác nhau thế nào, nhà 3 tầng nên dùng loại nào", "should_trigger": false},
+ {"query": "tính giúp anh khối lượng bê tông sàn 100m2 dày 12cm", "should_trigger": false},
+ {"query": "dịch đoạn hợp đồng thi công này sang tiếng Anh cho đối tác", "should_trigger": false},
+ {"query": "xem fanpage tháng này bài nào được nhiều tương tác nhất", "should_trigger": false},
+ {"query": "sửa lỗi GA4 không đếm lượt xem trên website", "should_trigger": false},
+ {"query": "cắt im lặng và gắn phụ đề cho video nghiệm thu này", "should_trigger": false},
+ {"query": "lập bảng theo dõi tiến độ thi công cho công trình nhà anh Tuấn", "should_trigger": false}
+]
