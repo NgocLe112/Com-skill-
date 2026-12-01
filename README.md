@@ -53,7 +53,8 @@ mkdir -p ~/.agents/skills && cp -r Com-skill-/skills/* ~/.agents/skills/
 
 ### Claude
 
-- Claude trong app hoặc web: tải tệp zip trong `dist/` lên phần Skills của tài khoản.
+- Claude trong app hoặc web: dùng tệp zip trong [`dist-claude/`](dist-claude), **không dùng `dist/`**. Claude.ai chỉ nhận mô tả skill tối đa 200 ký tự; bản `dist-claude/` giữ nguyên nội dung skill, chỉ thay mô tả bằng bản ngắn tiếng Việt.
+- Cài bằng điện thoại: mở tệp zip trong `dist-claude/` trên GitHub → **Download raw file** (lưu vào Tệp). Mở claude.ai bằng trình duyệt điện thoại → Cài đặt → Skills → **+** → Tải skill lên → chọn tệp zip vừa tải.
 - Claude Code: chép thư mục skill vào `~/.claude/skills/` (Windows: `%USERPROFILE%\.claude\skills\`).
 
 ## Kiểm thử skill (skill-creator)
@@ -68,5 +69,5 @@ Chạy lại trên máy có Claude Code (lệnh tính phí theo lượt chạy m
 2. Ưu tiên skill có sẵn, mã nguồn mở, giấy phép rõ ràng. Rà mã nguồn trước khi đưa vào; không đưa skill tự gửi dữ liệu ra ngoài hoặc cần API trả phí.
 3. Mỗi skill một thư mục trong `skills/`. Tên thư mục trùng `name` trong `SKILL.md`; `description` nói rõ **khi nào** dùng (tối đa 1024 ký tự).
 4. Chỉ ghi "Đã kiểm thử" sau khi chạy thật thành công; ghi ngày và kết quả vào `SKILL.md` và sổ SKILL_REGISTRY trên CONTROL CENTER.
-5. Đóng gói lại: `python scripts/build.py` (kiểm tra định dạng và tạo lại `dist/*.zip`), rồi commit cả thư mục skill và tệp zip.
+5. Đóng gói lại: `python scripts/build.py` (kiểm tra định dạng và tạo lại `dist/*.zip`) và `python scripts/build_claude.py` (tạo `dist-claude/*.zip`; skill mới phải có mô tả ngắn ≤ 200 ký tự trong script này), rồi commit cả thư mục skill và các tệp zip.
 6. Skill bên ngoài: giữ nguyên nội dung và giấy phép gốc; điều chỉnh riêng cho COM đặt trong `com-brand` hoặc một skill `com-*` mới.
