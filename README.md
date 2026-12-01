@@ -14,8 +14,16 @@ Kho skill dùng chung cho các nhân viên AI của **COM Design**: Claude, Chat
 | [copywriting](skills/copywriting) | 05 Marketing | Viết nội dung trang web, quảng cáo, tiêu đề | — | Đã kiểm thử 29/11/2026 |
 | [content-strategy](skills/content-strategy) | 05 Marketing | Lên kế hoạch, chủ đề, lịch nội dung | — | Chưa kiểm thử |
 | [seo-audit](skills/seo-audit) | 04 SEO | Kiểm tra SEO kỹ thuật, on-page, SEO địa phương | Địa chỉ website | Đã kiểm thử 29/11/2026 |
+| [find-skills](skills/find-skills) | Chung | Tìm và cài skill mới từ kho mở skills.sh khi thiếu năng lực | Node.js (lệnh `npx skills`) | Chưa kiểm thử |
+| [ads](skills/ads) | 05 Marketing | Lên kế hoạch, chạy, sửa quảng cáo trả phí Meta/Google; chia ngân sách | — | Chưa kiểm thử |
+| [ad-creative](skills/ad-creative) | 05 Marketing | Viết và chấm mẫu quảng cáo Facebook/TikTok/Google, góc tiếp cận mới | — | Chưa kiểm thử |
+| [copy-editing](skills/copy-editing) | 05 Marketing | Biên tập, rút gọn, soát lỗi nội dung đã có | — | Chưa kiểm thử |
+| [image](skills/image) | 05 Marketing | Ảnh marketing: banner, ảnh bài viết, ảnh mạng xã hội, ảnh OG | — | Chưa kiểm thử |
+| [schema](skills/schema) | 04 SEO | Thêm, sửa, kiểm tra schema JSON-LD (LocalBusiness, FAQ...) | Địa chỉ website | Chưa kiểm thử |
+| [ai-seo](skills/ai-seo) | 04 SEO | Để website được ChatGPT, Perplexity, Google AI trích dẫn | Địa chỉ website | Chưa kiểm thử |
+| [site-architecture](skills/site-architecture) | 04 SEO | Cấu trúc trang, menu, URL, liên kết nội bộ | Địa chỉ website | Chưa kiểm thử |
 
-`social`, `copywriting`, `content-strategy`, `seo-audit` lấy nguyên bản từ [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (giấy phép MIT, commit `2bf95ed`, kèm tệp LICENSE). Khi dùng các skill này cho COM, luôn cài kèm **com-brand** để có bối cảnh thương hiệu.
+`social`, `copywriting`, `content-strategy`, `seo-audit`, `ads`, `ad-creative`, `copy-editing`, `image`, `schema`, `ai-seo`, `site-architecture` lấy nguyên bản từ [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (giấy phép MIT, commit `2bf95ed`, kèm tệp LICENSE). `find-skills` lấy nguyên bản từ [vercel-labs/skills](https://github.com/vercel-labs/skills) (giấy phép MIT). Khi dùng các skill này cho COM, luôn cài kèm **com-brand** để có bối cảnh thương hiệu.
 
 Tệp cài sẵn cho từng skill nằm trong thư mục [`dist/`](dist): `dist/<tên-skill>.zip`.
 
