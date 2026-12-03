@@ -28,3 +28,16 @@ Với cửa, chọn type theo kích thước thực, đặt vào đúng tường
 - Sofa sâu 700; ưu tiên bo cong cạnh. Dùng 450 từ sàn làm cao độ mặt ngồi nếu bản vẽ chưa chỉ rõ, phân biệt với cao độ đỉnh tựa lưng.
 - Giường dùng C-BED, chỉnh kích thước theo thiết kế. Tủ áo dùng C-TUAO, chỉ đổi chiều dài và giữ sâu 600. Hai tab đầu giường là hai khối chữ nhật, mỗi bên đầu giường một khối, mặt bằng mỗi tab dài 550 × rộng 450.
 - Trong vệ sinh, dùng family 9392500 cho sen tắm, Lavabo cho chậu rửa mặt và BonCau cho xí bệt. Đọc kiểu host trước khi đặt, kiểm tra hướng sử dụng trong mặt bằng.
+
+## Phòng và hoàn thiện vệ sinh
+
+Đặt Room cho từng phòng kín ở đúng tầng và phase, điền tên công năng, kiểm tra diện tích dương. Dùng Room Tag liên kết với Room trên các mặt bằng tầng cần trình bày. Khi có nhiều view của cùng một tầng, tái dùng Room và bổ sung tag theo view.
+
+Trong mỗi khu vệ sinh, dựng lớp gạch lát dày 10 mm, viên 300 × 300 mm, theo biên sàn hoàn thiện. Kiểm tra cấu tạo sẵn để tránh chồng hai lớp gạch và giữ đúng cốt hoàn thiện thiết kế. Dựng lớp ốp tường phía trong bằng gạch 300 × 600 mm từ sàn hoàn thiện lên 2400 mm; xử lý các ô cửa và khoảng mở. Kiểm tra mặt cắt và 3D. Filled Region của bản vẽ lát là ký hiệu 2D riêng.
+
+## Cầu thang giữa hai tầng
+
+1. Lấy H theo mm từ chênh cao hai cốt sàn hoàn thiện thực tế, kể cả offset. Tính riêng từng khoảng tầng.
+2. Xét số **cổ bậc** N thuộc {17, 19, 21, 23, 25}. Chỉ giữ phương án H ≤ 190 × N, so sánh trước khi làm tròn. Tính chiều cao thực h = H/N. Dùng chiều rộng mặt bậc theo hướng bước chân (tread depth) mặc định 250 mm.
+3. Chia N cho các vế sao cho tổng số cổ bậc bằng N. Kiểm tra chiều chạy thực của từng vế, chiếu nghỉ và ô thang theo mặt bằng. Ưu tiên phương án theo hồ sơ; nếu có nhiều phương án cùng phù hợp và chưa chỉ định, chọn N nhỏ nhất trong số đó. Nếu thiếu kích thước ô thang, chỉ báo phương án sơ bộ. Nếu mọi phương án đều sai cao độ hoặc không vừa ô thang, báo H và ràng buộc cần điều chỉnh.
+4. Sau khi dựng, đọc lại Actual Number of Risers, Actual Riser Height, Actual Tread Depth và cao độ đầu/cuối. Kiểm tra tổng số cổ bậc thực tế của các vế, phân biệt số cổ bậc với số mặt bậc khi xử lý chiếu nghỉ.
