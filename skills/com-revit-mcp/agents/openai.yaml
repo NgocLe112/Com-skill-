@@ -1,0 +1,4 @@
+interface:
+  display_name: "COM Design · Revit MCP"
+  short_description: "Dựng mô hình và trình bày hồ sơ Revit theo COM TEMPLATE"
+  default_prompt: "Dùng $com-revit-mcp để dựng mô hình theo mặt bằng tôi cung cấp và dàn hồ sơ kiến trúc trên COM TEMPLATE."
