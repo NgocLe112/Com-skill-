@@ -1,0 +1,31 @@
+{
+  "manifest_version": "0.2",
+  "name": "capcut-vectcut",
+  "display_name": "CapCut (VectCutAPI)",
+  "version": "1.0.0",
+  "description": "Tao va sua ban nhap CapCut: video, am thanh, anh, chu, phu de, hieu ung, keyframe, luu vao CapCut. Chay VectCutAPI tai Documents\\ClaudeTools\\VectCutAPI.",
+  "author": { "name": "COM Design" },
+  "server": {
+    "type": "binary",
+    "entry_point": "launch.cmd",
+    "mcp_config": {
+      "command": "C:\\Windows\\System32\\cmd.exe",
+      "args": ["/c", "${__dirname}\\launch.cmd"],
+      "env": { "PYTHONIOENCODING": "utf-8" }
+    }
+  },
+  "tools": [
+    {"name": "create_draft", "description": "Tao ban nhap CapCut moi"},
+    {"name": "add_video", "description": "Them video vao ban nhap"},
+    {"name": "add_audio", "description": "Them am thanh"},
+    {"name": "add_image", "description": "Them anh"},
+    {"name": "add_text", "description": "Them chu"},
+    {"name": "add_subtitle", "description": "Them phu de tu SRT"},
+    {"name": "add_effect", "description": "Them hieu ung"},
+    {"name": "add_sticker", "description": "Them sticker"},
+    {"name": "add_video_keyframe", "description": "Them keyframe"},
+    {"name": "get_video_duration", "description": "Lay do dai video"},
+    {"name": "save_draft", "description": "Luu va dua ban nhap vao CapCut"}
+  ],
+  "compatibility": { "platforms": ["win32"] }
+}

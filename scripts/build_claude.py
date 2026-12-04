@@ -30,6 +30,10 @@ CLAUDE_DESC = {
     "schema": "Thêm, sửa, kiểm tra schema JSON-LD (LocalBusiness, FAQ, review...) cho website; chọn loại schema phù hợp từng trang.",
     "ai-seo": "Để website được ChatGPT, Perplexity, Google AI Overviews trích dẫn và giới thiệu (AEO/GEO); vì sao AI trích đối thủ.",
     "site-architecture": "Lên hoặc sắp xếp lại cấu trúc website: trang cần có, menu, URL, liên kết nội bộ, chuyển nền tảng.",
+    "com-capcut": "Dựng bản nháp CapCut cho COM Design: bóc lời tiếng Việt, phụ đề, video dọc 1080x1920, đưa thẳng vào CapCut qua MCP. Dùng khi làm video bằng CapCut hoặc cài/sửa MCP CapCut.",
+    "vectcut-api": "Tạo bản nháp CapCut bằng VectCutAPI (HTTP/MCP): thêm video, âm thanh, ảnh, chữ, phụ đề SRT, hiệu ứng, keyframe, chuyển cảnh.",
+    "capcut-director": "Chuẩn dựng video CapCut 9:16: cỡ chữ cho điện thoại, vùng an toàn, âm thanh nhiều lớp, cấu trúc Timelines của CapCut 9.x, đóng CapCut trước khi sửa.",
+    "capcut-edit": "Sửa dự án CapCut có sẵn bằng lệnh capcut: chữ, thời gian, tốc độ, âm lượng, animation, Ken Burns, cắt video dài thành short, phụ đề karaoke.",
 }
 
 
