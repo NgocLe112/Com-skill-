@@ -31,13 +31,15 @@ Với cửa, chọn type theo kích thước thực, đặt vào đúng tường
 
 ## Phòng và hoàn thiện vệ sinh
 
-Đặt Room cho từng phòng kín ở đúng tầng và phase, điền tên công năng, kiểm tra diện tích dương. Dùng Room Tag liên kết với Room trên các mặt bằng tầng cần trình bày. Khi có nhiều view của cùng một tầng, tái dùng Room và bổ sung tag theo view.
+Đặt Room cho từng phòng kín ở đúng tầng và phase, điền tên công năng, kiểm tra diện tích dương. Chọn đúng Room Tag loại **VNCC** trong COM TEMPLATE, liên kết với Room trên các mặt bằng tầng cần trình bày. Khi có nhiều view của cùng một tầng, tái dùng Room và bổ sung tag theo view.
 
 Trong mỗi khu vệ sinh, dựng lớp gạch lát dày 10 mm, viên 300 × 300 mm, theo biên sàn hoàn thiện. Kiểm tra cấu tạo sẵn để tránh chồng hai lớp gạch và giữ đúng cốt hoàn thiện thiết kế. Dựng lớp ốp tường phía trong bằng gạch 300 × 600 mm từ sàn hoàn thiện lên 2400 mm; xử lý các ô cửa và khoảng mở. Kiểm tra mặt cắt và 3D. Filled Region của bản vẽ lát là ký hiệu 2D riêng.
 
 ## Cầu thang giữa hai tầng
 
+Tìm thang mẫu đang có trong project tạo từ COM TEMPLATE. Đọc ID, level và hình học mẫu, vào Edit Stairs và chỉnh sketch các vế, đường biên, cổ bậc và chiếu nghỉ theo ô thang thực tế. Nếu cần thêm thang độc lập, sao chép mẫu trong project rồi edit bản sao. Mặc định bề rộng mỗi bản thang là **950 mm**, đo ngang vế, vuông góc chiều đi. Giữ nguyên tệp template gốc. Nếu thiếu mẫu hoặc công cụ không sửa được sketch, báo rõ phần đang chờ.
+
 1. Lấy H theo mm từ chênh cao hai cốt sàn hoàn thiện thực tế, kể cả offset. Tính riêng từng khoảng tầng.
 2. Xét số **cổ bậc** N thuộc {17, 19, 21, 23, 25}. Chỉ giữ phương án H ≤ 190 × N, so sánh trước khi làm tròn. Tính chiều cao thực h = H/N. Dùng chiều rộng mặt bậc theo hướng bước chân (tread depth) mặc định 250 mm.
 3. Chia N cho các vế sao cho tổng số cổ bậc bằng N. Kiểm tra chiều chạy thực của từng vế, chiếu nghỉ và ô thang theo mặt bằng. Ưu tiên phương án theo hồ sơ; nếu có nhiều phương án cùng phù hợp và chưa chỉ định, chọn N nhỏ nhất trong số đó. Nếu thiếu kích thước ô thang, chỉ báo phương án sơ bộ. Nếu mọi phương án đều sai cao độ hoặc không vừa ô thang, báo H và ràng buộc cần điều chỉnh.
-4. Sau khi dựng, đọc lại Actual Number of Risers, Actual Riser Height, Actual Tread Depth và cao độ đầu/cuối. Kiểm tra tổng số cổ bậc thực tế của các vế, phân biệt số cổ bậc với số mặt bậc khi xử lý chiếu nghỉ.
+4. Sau khi dựng, đo lại bề rộng bản thang giữa hai đường biên và đọc lại Actual Number of Risers, Actual Riser Height, Actual Tread Depth và cao độ đầu/cuối. Kiểm tra tổng số cổ bậc thực tế của các vế, phân biệt số cổ bậc với số mặt bậc khi xử lý chiếu nghỉ.
