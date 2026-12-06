@@ -34,6 +34,8 @@ CLAUDE_DESC = {
     "vectcut-api": "Tạo bản nháp CapCut bằng VectCutAPI (HTTP/MCP): thêm video, âm thanh, ảnh, chữ, phụ đề SRT, hiệu ứng, keyframe, chuyển cảnh.",
     "capcut-director": "Chuẩn dựng video CapCut 9:16: cỡ chữ cho điện thoại, vùng an toàn, âm thanh nhiều lớp, cấu trúc Timelines của CapCut 9.x, đóng CapCut trước khi sửa.",
     "capcut-edit": "Sửa dự án CapCut có sẵn bằng lệnh capcut: chữ, thời gian, tốc độ, âm lượng, animation, Ken Burns, cắt video dài thành short, phụ đề karaoke.",
+    "com-revit-mcp": "Dựng hoặc sửa mô hình Autodesk Revit qua MCP theo COM TEMPLATE của COM Design. Dùng khi mở dự án mới, vẽ kiến trúc, kết cấu, nội thất, đặt thiết bị hoặc lập, kiểm tra bộ sheet KT.",
+    "com-congnang": "Thiết kế, phân tích, kiểm tra mặt bằng công năng nhà ở Việt Nam: phân phòng, zoning, cầu thang, bếp, WC, giếng trời, nhà ống, nhà phố, biệt thự, căn hộ. Tính kích thước thực, không thay thẩm định.",
 }
 
 
