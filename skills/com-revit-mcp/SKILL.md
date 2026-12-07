@@ -1,5 +1,5 @@
 ---
-name: com-revit-mcp
+name: "com-revit-mcp"
 description: Dựng hoặc sửa mô hình Autodesk Revit qua MCP theo COM TEMPLATE của COM Design. Dùng khi mở dự án mới, vẽ kiến trúc, kết cấu, đồ nội thất, đặt thiết bị hoặc lập và kiểm tra bộ sheet KT của COM Design.
 ---
 
@@ -11,4 +11,5 @@ description: Dựng hoặc sửa mô hình Autodesk Revit qua MCP theo COM TEMPL
 4. Đọc các level, grid, family/type, host, view và sheet liên quan. Lấy ID thực từ mô hình. Kiểm tra dữ liệu quyết định hình học như kích thước nhà, nhịp trục, chiều cao tầng và vị trí cửa từ đề bài, bản vẽ hoặc mô hình. Nếu còn thiếu, làm phần xác định được rồi hỏi đúng thông số cần thiết.
 5. Dựng theo quan hệ phụ thuộc: level và trục → cột, tường, dầm, sàn → cửa và nội thất → view và sheet. Kích thước mặc định tính bằng mm. Chuyển đổi theo giao diện lệnh đúng một lần. Dùng tham số instance nếu có; nếu kích thước là tham số type, tái dùng type đúng kích thước hoặc nhân bản type trước khi đổi để bảo toàn các phần tử khác.
 6. Sau mỗi nhóm, đọc lại ID, loại, level, kích thước và vị trí. Khi kết nối gián đoạn, truy vấn trạng thái dự án trước khi thử lại; đối chiếu ID hoặc vị trí, host và type để tránh vẽ trùng. Nếu MCP thiếu chức năng, chỉ dùng phương thức khác có trong phiên tạo đúng đối tượng Revit yêu cầu. Ghi rõ phần còn thiếu nếu chưa thực hiện được.
-7. Bàn giao tên dự án, tầng/view/sheet đã xử lý, các sai khác hoặc mục còn chờ. Tôn trọng yêu cầu xem trước hoặc chưa lưu. Khi được yêu cầu chụp ảnh, mở đúng view/sheet trên Revit và gửi ảnh thực tế.
+7. Trước khi bàn giao bộ sheet, xuất một PDF kiểm tra riêng, đọc từng trang theo [danh sách kiểm tra PDF](references/kiem-tra.md), sửa rồi xuất lại. Bản giao đặt tên mới, không ghi đè bản cũ.
+8. Bàn giao tên dự án, tầng/view/sheet đã xử lý, các sai khác hoặc mục còn chờ. Tôn trọng yêu cầu xem trước hoặc chưa lưu. Khi được yêu cầu chụp ảnh, mở đúng view/sheet trên Revit và gửi ảnh thực tế.
