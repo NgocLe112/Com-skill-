@@ -78,3 +78,8 @@ Chạy lại trên máy có Claude Code (lệnh tính phí theo lượt chạy m
 4. Chỉ ghi "Đã kiểm thử" sau khi chạy thật thành công; ghi ngày và kết quả vào `SKILL.md` và sổ SKILL_REGISTRY trên CONTROL CENTER.
 5. Đóng gói lại: `python scripts/build.py` (kiểm tra định dạng và tạo lại `dist/*.zip`) và `python scripts/build_claude.py` (tạo `dist-claude/*.zip`; skill mới phải có mô tả ngắn ≤ 200 ký tự trong script này), rồi commit cả thư mục skill và các tệp zip.
 6. Skill bên ngoài: giữ nguyên nội dung và giấy phép gốc; điều chỉnh riêng cho COM đặt trong `com-brand` hoặc một skill `com-*` mới.
+
+## COM Buffer (08/12/2026)
+
+[Plugin và mã nguồn](plugins/com-buffer) · [Skill com-buffer](skills/com-buffer) · [Gói plugin](dist-plugins/com-buffer.zip).
+Buffer MCP/API chính thức, OAuth, video Drive và CONTROL CENTER. 21 kiểm thử mô phỏng đạt; chưa nghiệm thu OAuth, đăng thật hay Cloud khi HomePC tắt. Giữ Metricool đến khi nghiệm thu. Không chứa khóa API hoặc ID nội bộ.

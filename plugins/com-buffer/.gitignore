@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.sqlite*
+runtime/
+state/
+secrets/
+*.token
+*.credentials.json
+*.mp4
+*.mov
+*.webm

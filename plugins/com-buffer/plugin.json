@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "com-buffer",
+  "version": "0.1.0",
+  "description": "Quản lý video COM AI OFFICE qua Buffer chính thức, Google Drive và CONTROL CENTER; triển khai song song đến khi kiểm thử đạt.",
+  "author": { "name": "COM Design" },
+  "repository": "https://github.com/NgocLe112/Com-skill-",
+  "keywords": ["buffer", "com-design", "video", "scheduling"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "COM Buffer",
+        "shortDescription": "Đăng video và quản lý lịch",
+        "longDescription": "Kết nối MCP chính thức của Buffer bằng OAuth. Skill com-buffer hướng dẫn Facebook Reels, TikTok và YouTube Shorts, đối chiếu chống trùng trong CONTROL CENTER, giữ Metricool cho đến khi nghiệm thu. Kèm Python CLI gọi API trực tiếp; không chứa khóa API.",
+        "developerName": "COM Design",
+        "category": "Business & Operations",
+        "capabilities": [],
+        "defaultPrompt": "Kiểm tra kết nối COM Buffer, nguồn video và CONTROL CENTER trước khi xử lý các bài đã duyệt."
+      }
+    }
+  }
+}
