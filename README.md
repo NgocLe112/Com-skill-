@@ -15,6 +15,7 @@ Kho skill dùng chung cho các nhân viên AI của **COM Design**: Claude, Chat
 | [content-strategy](skills/content-strategy) | 05 Marketing | Lên kế hoạch, chủ đề, lịch nội dung | — | Chưa kiểm thử |
 | [seo-audit](skills/seo-audit) | 04 SEO | Kiểm tra SEO kỹ thuật, on-page, SEO địa phương | Địa chỉ website | Đã kiểm thử 29/11/2026 |
 | [find-skills](skills/find-skills) | Chung | Tìm và cài skill mới từ kho mở skills.sh khi thiếu năng lực | Node.js (lệnh `npx skills`) | Chưa kiểm thử |
+| [skill-installer](skills/skill-installer) | Chung | Liệt kê và cài skill cho Codex từ kho OpenAI hoặc repo GitHub | Python 3.10+, mạng; Git khi dùng phương án dự phòng | Bản gốc hệ thống Codex xuất 08/12/2026; đã kiểm tra đóng gói, chưa chạy cài đặt thực tế |
 | [ads](skills/ads) | 05 Marketing | Lên kế hoạch, chạy, sửa quảng cáo trả phí Meta/Google; chia ngân sách | — | Chưa kiểm thử |
 | [ad-creative](skills/ad-creative) | 05 Marketing | Viết và chấm mẫu quảng cáo Facebook/TikTok/Google, góc tiếp cận mới | — | Chưa kiểm thử |
 | [copy-editing](skills/copy-editing) | 05 Marketing | Biên tập, rút gọn, soát lỗi nội dung đã có | — | Chưa kiểm thử |
@@ -31,6 +32,8 @@ Kho skill dùng chung cho các nhân viên AI của **COM Design**: Claude, Chat
 | [com-sketchup-mat-bang](skills/com-sketchup-mat-bang) | 03 Thiết kế | Dựng, sửa mô hình SketchUp qua MCP từ mặt bằng (một hay nhiều tầng): tường liền khối, cửa nhôm kính, sàn, cầu thang, nội thất khối bo cong | SketchUp + MCP SketchUp | v2.0.0 08/12/2026; bản 1.0.0 đã kiểm thử skill-creator (19/19 khi có skill, 82% khi không có); tình huống cầu thang mới chưa chạy |
 
 `social`, `copywriting`, `content-strategy`, `seo-audit`, `ads`, `ad-creative`, `copy-editing`, `image`, `schema`, `ai-seo`, `site-architecture` lấy nguyên bản từ [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (giấy phép MIT, commit `2bf95ed`, kèm tệp LICENSE). `find-skills` lấy nguyên bản từ [vercel-labs/skills](https://github.com/vercel-labs/skills) (giấy phép MIT). Khi dùng các skill này cho COM, luôn cài kèm **com-brand** để có bối cảnh thương hiệu. `vectcut-api` và `capcut-director` lấy nguyên bản từ [sun-guannan/VectCutAPI](https://github.com/sun-guannan/VectCutAPI) (giấy phép Apache-2.0, commit `32f5c80`); `capcut-edit` từ [renezander030/capcut-cli](https://github.com/renezander030/capcut-cli) (giấy phép MIT, commit `01010f3`); mỗi skill kèm tệp LICENSE. Ba skill này dùng cùng **com-capcut** (bộ cài MCP, bản vá `com_ext.py` và quy trình riêng của COM).
+
+`skill-installer` được sao chép nguyên bộ từ skill hệ thống đi kèm Codex ngày 08/12/2026, có nguồn tại [openai/skills](https://github.com/openai/skills/tree/main/skills/.system/skill-installer), giữ nguyên `LICENSE.txt` (Apache-2.0). Codex đã có sẵn skill này; bản trong kho phục vụ lưu trữ và chia sẻ. Script cài vào `$CODEX_HOME/skills` (mặc định `~/.codex/skills`). Gói `dist-claude/skill-installer.zip` chỉ rút ngắn mô tả theo quy ước đóng gói của kho; chức năng cài đặt vẫn dành cho Codex.
 
 Tệp cài sẵn cho từng skill nằm trong thư mục [`dist/`](dist): `dist/<tên-skill>.zip`.
 

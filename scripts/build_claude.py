@@ -16,6 +16,7 @@ SKILLS = os.path.join(ROOT, "skills")
 OUT = os.path.join(ROOT, "dist-claude")
 
 CLAUDE_DESC = {
+    "skill-installer": "Liệt kê và cài skill cho Codex từ kho OpenAI hoặc repo GitHub (kể cả repo riêng tư). Dùng khi cần tìm skill có thể cài hoặc cài từ tên, đường dẫn hay URL GitHub.",
     "com-buffer": "Đăng video Facebook Reels, TikTok, YouTube Shorts bằng Buffer; lên lịch, sửa/hủy lịch, chống trùng và ghi kết quả vào CONTROL CENTER. Chỉ dùng bài đã duyệt, giữ Metricool tới nghiệm thu.",
     "com-brand": "Thương hiệu COM Design: tên, SĐT/Zalo, địa chỉ, web, logo, màu, giọng văn, điều không được bịa. Dùng trước khi viết bất kỳ nội dung nào mang tên COM Design.",
     "com-video-edit": "Edit video ngắn cho COM Design bằng FFmpeg: cắt im lặng, phụ đề tiếng Việt, chuẩn âm -14 LUFS, khung dọc 1080x1920, logo. Dùng khi được giao edit, cắt hay làm video TikTok/Reels.",
