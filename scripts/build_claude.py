@@ -36,6 +36,7 @@ CLAUDE_DESC = {
     "capcut-edit": "Sửa dự án CapCut có sẵn bằng lệnh capcut: chữ, thời gian, tốc độ, âm lượng, animation, Ken Burns, cắt video dài thành short, phụ đề karaoke.",
     "com-revit-mcp": "Dựng hoặc sửa mô hình Autodesk Revit qua MCP theo COM TEMPLATE của COM Design. Dùng khi mở dự án mới, vẽ kiến trúc, kết cấu, nội thất, đặt thiết bị hoặc lập, kiểm tra bộ sheet KT.",
     "com-congnang": "Thiết kế, phân tích, kiểm tra mặt bằng công năng nhà ở Việt Nam: phân phòng, zoning, cầu thang, bếp, WC, giếng trời, nhà ống, nhà phố, biệt thự, căn hộ. Tính kích thước thực, không thay thẩm định.",
+    "com-sketchup-mat-bang": "Dựng lại mặt bằng nhà từ ảnh bản vẽ 2D vào SketchUp qua MCP (eval_ruby) cho COM Design: đọc trục, tường 220/110, cửa nhôm kính, nội thất khối bo cong.",
 }
 
 
