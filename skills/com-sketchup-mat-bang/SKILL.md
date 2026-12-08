@@ -5,7 +5,7 @@ description: Dựng lại mặt bằng nhà từ ảnh bản vẽ 2D (kèm hoặ
 
 # Dựng mặt bằng SketchUp từ ảnh bản vẽ (COM Design)
 
-Phiên bản 1.0.0 (08/12/2026). Rút ra từ lần dựng thật đầu tiên (nhà 1 tầng 13000 × 9000), đã được Giám đốc duyệt nội dung. Chưa chạy skill-creator.
+Phiên bản 1.0.0 (08/12/2026). Rút ra từ lần dựng thật đầu tiên (nhà 1 tầng 13000 × 9000), đã được Giám đốc duyệt nội dung. Đã chạy skill-creator 08/12/2026: 19/19 tiêu chí đạt khi có skill, 82% khi không có skill (3 tình huống thử trong `evals/`).
 
 Dùng khi người dùng gửi ảnh mặt bằng (2D, có thể kèm phối cảnh 3D) và yêu cầu dựng lại trong SketchUp đang mở, qua MCP `sketchup-mcp2` (công cụ chính: `eval_ruby`, `get_model_info`, `get_viewport_screenshot`). Trả lời bằng tiếng Việt.
 

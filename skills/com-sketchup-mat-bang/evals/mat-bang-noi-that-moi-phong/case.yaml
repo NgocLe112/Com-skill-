@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: mat-bang-noi-that-moi-phong
+expected_outcome: |
+  dung_mat_bang.rb rebuilds the ground floor of mat-bang.jpg with walls and doors where the drawing has them (bedroom 1 door next to the X5 wall, no wall between living room and kitchen), walls as single extruded solids merged into one, and rough rounded-block furniture in every room including the three bedrooms and both WCs, with WC fixtures centred about 450 mm from the nearest wall.
+context:
+  scaffold_script: place-files.sh
