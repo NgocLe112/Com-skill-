@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: mat-bang-khong-noi-that-phong-ngu
+expected_outcome: |
+  bang_tuong_cua.md and dung_mat_bang.rb rebuild the ground floor of mat-bang.jpg (13000 x 9000, 3 bedrooms in the top row, 2 WCs at the top right, open living room and kitchen, altar room at the bottom left) with every wall and door where the drawing has it: bedroom 1's door at its right corner next to the X5 wall, the small WC entered from bedroom 1 through the X5 wall, no wall between living room and kitchen, the altar room open to the living room. Each wall is one extruded solid with openings cut in, branch walls stop at the face of the walls they meet, all walls are merged into one solid, heights and sills follow the prompt, and there is no furniture in bedrooms or WCs. The reply lists the dimensions that were interpolated.
+context:
+  scaffold_script: place-files.sh

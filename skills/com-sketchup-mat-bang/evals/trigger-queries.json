@@ -1,0 +1,74 @@
+[
+ {
+  "query": "qua MCP dựng lại mặt bằng này trong sketchup giúp anh, tường 220, cao 3800, cửa nhôm kính",
+  "should_trigger": true
+ },
+ {
+  "query": "anh gửi ảnh mặt bằng tầng 1 nhà ống 5x20, dựng 3D sơ bộ trong sketchup đang mở cho anh xem khối",
+  "should_trigger": true
+ },
+ {
+  "query": "cái mặt bằng chụp từ cad này em đưa vào sketchup giúp, có nội thất khối đơn giản thôi",
+  "should_trigger": true
+ },
+ {
+  "query": "trong sketchup chỗ tường ngăn phòng ngủ giao với tường hành lang bị chồng, sửa lại cho liền khối",
+  "should_trigger": true
+ },
+ {
+  "query": "cửa phòng ngủ 1 em dựng sai vị trí rồi, soi lại bản vẽ rồi sửa trong sketchup",
+  "should_trigger": true
+ },
+ {
+  "query": "dựng tường và khoét cửa đi, cửa sổ cho mặt bằng biệt thự này bằng eval_ruby, bậu cửa sổ 900",
+  "should_trigger": true
+ },
+ {
+  "query": "build this floor plan image in my open SketchUp model via MCP, 220 walls, aluminium glass doors",
+  "should_trigger": true
+ },
+ {
+  "query": "ảnh phối cảnh và mặt bằng căn nhà cấp 4 đây, dựng lại trên sketchup 2024 giúp chị, kích thước nào không rõ thì nội suy",
+  "should_trigger": true
+ },
+ {
+  "query": "dựng thêm cầu thang chữ L từ tầng 1 lên tầng 2 trong file sketchup đang mở, khoét lỗ sàn luôn",
+  "should_trigger": true
+ },
+ {
+  "query": "nhà phố 3 tầng 5x18, anh gửi 3 ảnh mặt bằng, dựng khối sketchup từng tầng có sàn và cầu thang",
+  "should_trigger": true
+ },
+ {
+  "query": "dựng mô hình revit theo mặt bằng này, dùng COM TEMPLATE và lập sheet KT",
+  "should_trigger": false
+ },
+ {
+  "query": "phân tích công năng mặt bằng này xem phòng ngủ có thiếu sáng không, bếp đặt vậy hợp lý chưa",
+  "should_trigger": false
+ },
+ {
+  "query": "tính giúp anh cầu thang tầng cao 3600, bậc bao nhiêu thì vừa",
+  "should_trigger": false
+ },
+ {
+  "query": "xuất file sketchup này ra ảnh render góc nhìn từ sân",
+  "should_trigger": false
+ },
+ {
+  "query": "viết bài facebook giới thiệu mẫu nhà cấp 4 ba phòng ngủ vừa thiết kế xong",
+  "should_trigger": false
+ },
+ {
+  "query": "cài giúp anh MCP SketchUp trên máy Windows, Claude Desktop không thấy tool",
+  "should_trigger": false
+ },
+ {
+  "query": "bóc khối lượng tường gạch 220 và 110 cho mặt bằng này để báo giá",
+  "should_trigger": false
+ },
+ {
+  "query": "vẽ lại mặt bằng này thành file cad dwg",
+  "should_trigger": false
+ }
+]

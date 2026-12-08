@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cau-thang-chu-u-nha-ong
+expected_outcome: |
+  dung_nha.rb builds a 4500 x 16000 two-storey tube house: 220 walls, 3600 ground storey, a U-shaped stair against the left wall starting at y = 6200 and rising towards the back with two 900 flights, a 100 gap and a back landing, risers between 150 and 175 summing to the full floor-to-floor height, a cut-out in the level-2 slab over the stair with 1100 railing, a 900 handrail on the stair, the rear WC with 110 partitions and a 700 door, and rounded-block furniture. bang_tuong_cua.md reports the riser count, riser height, tread depth and 2h+b.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sua-giao-tuong-script-cu
+expected_outcome: |
+  tuong_moi.rb keeps every wall centreline, wall thickness, door and window of tuong_cu.rb, but builds each wall as one extruded profile with the openings cut in (no separate block above a door), stops the bedroom partition walls at the faces of the corridor wall and back wall instead of their centrelines, and merges all walls into one solid.
+context:
+  scaffold_script: place-files.sh
