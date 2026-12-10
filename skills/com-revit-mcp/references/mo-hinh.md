@@ -22,6 +22,8 @@ Với cửa, chọn type theo kích thước thực, đặt vào đúng tường
 
 Sau khi đặt, kiểm tra cửa thực sự khoét tường: tường host phải liệt kê cửa trong danh sách insert (`FindInserts`), và mặt bằng không còn nét cắt tường chạy qua ô cửa. Nếu không, đặt lại cửa vào tường đó, chuyển tag sang cửa mới; cửa nằm trong Assembly thì thêm cửa mới vào Assembly trước khi xoá cửa cũ. Cánh cửa không được quét vào thiết bị hay tường: đổi bên bản lề hoặc hướng mở khi cần.
 
+Kiểm tra thêm trên mặt bằng in: tường phải bị ngắt tại ô cửa, khung cửa nằm trong chiều dày tường (không nằm trên mặt tường), hatch tường không chạy liền qua ô cửa. Nếu lỗi, tìm nguyên nhân theo thứ tự: cửa có host đúng tường không; có hai tường trùng chồng lên nhau tại vị trí đó không (một tường bị khoét, tường kia vẫn liền); điểm đặt cửa có nằm trên đường định vị của tường không. Xoá tường trùng hoặc đặt lại cửa, rồi kiểm tra lại trên mặt bằng.
+
 ## Nội thất và thiết bị
 
 - Dựng bếp, sofa, bàn trà và bàn ghế ăn bằng Model In-Place. Với tủ bếp chọn category Furniture. API không tạo được Model In-Place: khi đó dựng family Furniture dạng khối đúng kích thước, đặt đúng tầng và báo rõ là chưa phải Model In-Place.

@@ -44,3 +44,10 @@ Rút ra từ các lần sửa hồ sơ thực tế. Áp dụng khi dựng view, 
 8. Mặt cắt WC thể hiện ô gạch ốp; bếp có tủ bếp dưới.
 9. Thang và mặt bằng khớp ảnh mẫu.
 10. Danh mục bản vẽ khớp số và tên tờ thực tế.
+11. Chữ, Room Tag, Door/Window Tag nằm ở khoảng trắng, không đè lên mô hình, dim hay tag khác.
+12. Không có đường dim ngoài nằm trong vùng mô hình; mặt bằng kiến trúc và mặt bằng cửa có dim trong lòng nhà tới tim tường bên trong.
+13. Không viewport nào cắt vào mô hình hoặc dim; tiêu đề căn giữa ngay dưới hình và đồng nhất kiểu, khoảng cách giữa các tờ.
+14. Tại mọi ô cửa tường bị ngắt, khung cửa nằm trong chiều dày tường, hatch tường không chạy liền qua ô cửa.
+15. Mặt bằng lát: viên góc định vị là viên nguyên, tô đen, có ghi chú "VIÊN ĐỊNH VỊ".
+16. Tờ vệ sinh: cả năm view có dim, có ghi chú loại và kích thước gạch; 3D nhìn từ trên xuống thấy bên trong.
+17. Chi tiết cửa chỉ dim phủ bì; cửa nhiều cánh có thêm dim từng cánh và tổng.
