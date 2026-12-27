@@ -1,0 +1,4 @@
+interface:
+  display_name: "SketchUp nhà phố qua MCP"
+  short_description: "Dựng nhà phố từ hồ sơ CAD và kiểm tra từng bước"
+  default_prompt: "Dùng $sketchup-nha-pho để dựng nhà phố trong SketchUp qua MCP từ hồ sơ của tôi, kiểm tra đơn vị và cao độ trước khi dựng từng tầng."

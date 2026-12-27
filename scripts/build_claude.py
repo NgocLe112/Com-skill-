@@ -16,6 +16,7 @@ SKILLS = os.path.join(ROOT, "skills")
 OUT = os.path.join(ROOT, "dist-claude")
 
 CLAUDE_DESC = {
+    "sketchup-nha-pho": "Dựng và sửa mô hình nhà phố trong SketchUp qua MCP từ hồ sơ CAD/PDF/ảnh; kiểm tra đơn vị, cao độ, tường, sàn, cửa, cầu thang và mặt đứng.",
     "com-sketchup-nha-ruby": "Dựng nhà phố, nhà vườn bằng SketchUp MCP Ruby trên HomePC; công năng, mái Nhật/Thái, nội thất, scene và kiểm tra theo chuẩn COM.",
     "lu-sketchup-trimble": "Cài skill LU AI gốc và kết nối Trimble SketchUp chính hãng trên Claude để tạo file SKP trên cloud; không dùng Ruby cục bộ.",
     "skill-installer": "Liệt kê và cài skill cho Codex từ kho OpenAI hoặc repo GitHub (kể cả repo riêng tư). Dùng khi cần tìm skill có thể cài hoặc cài từ tên, đường dẫn hay URL GitHub.",
