@@ -16,6 +16,8 @@ SKILLS = os.path.join(ROOT, "skills")
 OUT = os.path.join(ROOT, "dist-claude")
 
 CLAUDE_DESC = {
+    "com-sketchup-nha-ruby": "Dựng nhà phố, nhà vườn bằng SketchUp MCP Ruby trên HomePC; công năng, mái Nhật/Thái, nội thất, scene và kiểm tra theo chuẩn COM.",
+    "lu-sketchup-trimble": "Cài skill LU AI gốc và kết nối Trimble SketchUp chính hãng trên Claude để tạo file SKP trên cloud; không dùng Ruby cục bộ.",
     "skill-installer": "Liệt kê và cài skill cho Codex từ kho OpenAI hoặc repo GitHub (kể cả repo riêng tư). Dùng khi cần tìm skill có thể cài hoặc cài từ tên, đường dẫn hay URL GitHub.",
     "com-buffer": "Đăng video Facebook Reels, TikTok, YouTube Shorts bằng Buffer; lên lịch, sửa/hủy lịch, chống trùng và ghi kết quả vào CONTROL CENTER. Chỉ dùng bài đã duyệt, giữ Metricool tới nghiệm thu.",
     "com-brand": "Thương hiệu COM Design: tên, SĐT/Zalo, địa chỉ, web, logo, màu, giọng văn, điều không được bịa. Dùng trước khi viết bất kỳ nội dung nào mang tên COM Design.",

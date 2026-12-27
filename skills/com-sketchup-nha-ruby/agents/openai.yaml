@@ -1,0 +1,4 @@
+interface:
+  display_name: "COM SketchUp Nhà Ruby"
+  short_description: "Dựng nhà phố, nhà vườn qua SketchUp MCP Ruby"
+  default_prompt: "Dựng nhà bằng SketchUp MCP Ruby trên HomePC theo công năng, mẫu mái và chuẩn COM."

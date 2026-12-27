@@ -50,7 +50,7 @@ Tệp cài sẵn cho từng skill nằm trong thư mục [`dist/`](dist): `dist/
 
 Chép thư mục skill vào thư mục skill của người dùng, Codex tự nhận skill mới (không thấy thì khởi động lại Codex):
 
-- Windows: `%USERPROFILE%\.agents\skills\`
+- Windows: `%USERPROFILE%\.agents\skills`
 - macOS / Linux: `~/.agents/skills/`
 
 ```
@@ -65,7 +65,7 @@ mkdir -p ~/.agents/skills && cp -r Com-skill-/skills/* ~/.agents/skills/
 
 - Claude trong app hoặc web: dùng tệp zip trong [`dist-claude/`](dist-claude), **không dùng `dist/`**. Claude.ai chỉ nhận mô tả skill tối đa 200 ký tự; bản `dist-claude/` giữ nguyên nội dung skill, chỉ thay mô tả bằng bản ngắn tiếng Việt.
 - Cài bằng điện thoại: mở tệp zip trong `dist-claude/` trên GitHub → **Download raw file** (lưu vào Tệp). Mở claude.ai bằng trình duyệt điện thoại → Cài đặt → Skills → **+** → Tải skill lên → chọn tệp zip vừa tải.
-- Claude Code: chép thư mục skill vào `~/.claude/skills/` (Windows: `%USERPROFILE%\.claude\skills\`).
+- Claude Code: chép thư mục skill vào `~/.claude/skills/` (Windows: `%USERPROFILE%\.claude\skills`).
 
 ## Kiểm thử skill (skill-creator)
 
@@ -86,3 +86,12 @@ Chạy lại trên máy có Claude Code (lệnh tính phí theo lượt chạy m
 
 [Plugin và mã nguồn](plugins/com-buffer) · [Skill com-buffer](skills/com-buffer) · [Gói plugin](dist-plugins/com-buffer.zip).
 Buffer MCP/API chính thức, OAuth, video Drive và CONTROL CENTER. 21 kiểm thử mô phỏng đạt; chưa nghiệm thu OAuth, đăng thật hay Cloud khi HomePC tắt. Giữ Metricool đến khi nghiệm thu. Không chứa khóa API hoặc ID nội bộ.
+
+## SketchUp: hai backend riêng (27/12/2026)
+
+| Mục | Dùng ở đâu | Cài như thế nào |
+|---|---|---|
+| [LU AI gốc – Trimble](skills/lu-sketchup-trimble) | Claude Cloud + Trimble ID, không bật HomePC | Tải [gói chính chủ LU Studio](https://lustudio.vn/skills/dung-nha-pho-sketchup.skill) và cài connector [Trimble SketchUp](https://claude.com/marketplace/plugins/sketchup); mục trong repo là hướng dẫn, không lưu lại mã LU. |
+| [COM SketchUp Nhà – Ruby](skills/com-sketchup-nha-ruby) | SketchUp Desktop HomePC + MCP Ruby đang có | Cài [ChatGPT/Codex ZIP](dist/com-sketchup-nha-ruby.zip), [Claude ZIP](dist-claude/com-sketchup-nha-ruby.zip), ứng dụng kèm com-sketchup-mat-bang và com-congnang. Có helper mái, bảng kiểm tọa độ, scene và bố trí nội thất; chưa nghiệm thu trên SketchUp thực. |
+
+MCP chính hãng Trimble: `https://api.sketchup.com/mcp/v1/sketchup/mcp`. Không thay cầu nối Ruby COM; không gửi credential vào repo. Bản LU gốc do tác giả phân phối. Hai mục là hai cách dùng độc lập, không phải một công cụ dùng được mọi backend.
